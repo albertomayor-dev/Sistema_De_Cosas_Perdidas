@@ -1,12 +1,16 @@
 using System;
+using System.IO.Ports;
 
 namespace Sistema_De_Cosas_Perdidas
 {
+
     public partial class Form1 : Form
     {
+        SerialPort serialPort = new SerialPort();
         public Form1()
         {
             InitializeComponent();
+            combox_COM.Items.AddRange(SerialPort.GetPortNames());
         }
 
         private void Form1_Load(object sender, EventArgs e)
@@ -143,52 +147,31 @@ namespace Sistema_De_Cosas_Perdidas
 
         private void btn_buscar_Click(object sender, EventArgs e)
         {
-            switch (textbox_ID.Text)
+            Label[] objetos = { lbl_0, lbl_1, lbl_2, lbl_3, lbl_4, lbl_5, lbl_6, lbl_7 };
+            Label[] ids = { ID_0, ID_1, ID_2, ID_3, ID_4, ID_5, ID_6, ID_7 };
+
+            if (int.TryParse(textbox_ID.Text, out int id) && id >= 0 && id <= 7)
             {
-                case "0":
-                    BUSC_ID.Text = lbl_0.Text.ToString();
-                    BUSC_OBJ.Text = ID_0.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "1":
-                    BUSC_ID.Text = lbl_1.Text.ToString();
-                    BUSC_OBJ.Text = ID_1.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "2":
-                    BUSC_ID.Text = lbl_2.Text.ToString();
-                    BUSC_OBJ.Text = ID_2.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "3":
-                    BUSC_ID.Text = lbl_3.Text.ToString();
-                    BUSC_OBJ.Text = ID_3.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "4":
-                    BUSC_ID.Text = lbl_4.Text.ToString();
-                    BUSC_OBJ.Text = ID_4.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "5":
-                    BUSC_ID.Text = lbl_5.Text.ToString();
-                    BUSC_OBJ.Text = ID_5.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "6":
-                    BUSC_ID.Text = lbl_6.Text.ToString();
-                    BUSC_OBJ.Text = ID_6.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                case "7":
-                    BUSC_ID.Text = lbl_7.Text.ToString();
-                    BUSC_OBJ.Text = ID_7.Text.ToString();
-                    btn_ENCONTRAR.Visible = true;
-                    break;
-                default:
-                    MessageBox.Show("ID no encontrado, por favor ingrese un ID valido del 0 al 7", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                if (string.IsNullOrEmpty(objetos[id].Text))
+                {
+                    MessageBox.Show("No hay ningún objeto con ese ID", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    BUSC_ID.Text = "";
+                    BUSC_OBJ.Text = "";
                     btn_ENCONTRAR.Visible = false;
-                    break;
+                }
+                else
+                {
+                    BUSC_ID.Text = objetos[id].Text;
+                    BUSC_OBJ.Text = ids[id].Text;
+                    btn_ENCONTRAR.Visible = true;
+                }
+            }
+            else
+            {
+                MessageBox.Show("ID no encontrado, por favor ingrese un ID válido del 0 al 7", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                BUSC_ID.Text = "";
+                BUSC_OBJ.Text = "";
+                btn_ENCONTRAR.Visible = false;
             }
         }
 
@@ -199,81 +182,55 @@ namespace Sistema_De_Cosas_Perdidas
 
         private void btn_ENCONTRAR_Click(object sender, EventArgs e)
         {
-            switch (textbox_ID.Text)
+            Label[] objetos = { lbl_0, lbl_1, lbl_2, lbl_3, lbl_4, lbl_5, lbl_6, lbl_7 };
+            Label[] ids = { ID_0, ID_1, ID_2, ID_3, ID_4, ID_5, ID_6, ID_7 };
+
+            if (int.TryParse(textbox_ID.Text, out int id) && id >= 0 && id <= 7)
             {
-                case "0":
-                    lbl_0.Text = "";
-                    ID_0.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    textbox_ID.Text = "";
-                    break;
+                objetos[id].Text = "";
+                ids[id].Text = "";
+                btn_ENCONTRAR.Visible = false;
+                BUSC_ID.Text = "";
+                BUSC_OBJ.Text = "";
+                MessageBox.Show("Objeto encontrado y retirado con éxito", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                textbox_ID.Text = "";
+            }
+        }
 
-                case "1":
-                    lbl_1.Text = "";
-                    ID_1.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        private void textbox_ID_TextChanged(object sender, EventArgs e)
+        {
 
-                    break;
+        }
 
-                case "2":
-                    lbl_2.Text = "";
-                    ID_2.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    break;
+        private void combox_COM_SelectedIndexChanged(object sender, EventArgs e)
+        {
 
-                case "3":
-                    lbl_3.Text = "";
-                    ID_3.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    break;
+        }
 
-                case "4":
-                    lbl_4.Text = "";
-                    ID_4.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    break;
+        private void btn_CONNECT_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                serialPort.PortName = combox_COM.SelectedItem.ToString();
+                serialPort.BaudRate = 115200;
+                serialPort.Open();
+                MessageBox.Show("Connected to " + serialPort.PortName, "Info",
+                MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Error", MessageBoxButtons.OK,
+                MessageBoxIcon.Error);
+            }
+        }
 
-                case "5":
-                    lbl_5.Text = "";
-                    ID_5.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    break;
-
-                case "6":
-                    lbl_6.Text = "";
-                    ID_6.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    break;
-
-                case "7":
-                    lbl_7.Text = "";
-                    ID_7.Text = "";
-                    btn_ENCONTRAR.Visible = false;
-                    BUSC_ID.Text = "";
-                    BUSC_OBJ.Text = "";
-                    MessageBox.Show("Objeto encontrado y retirado con exito", "Exito", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    break;
+        private void btn_CLOSE_Click(object sender, EventArgs e)
+        {
+            if (serialPort.IsOpen)
+            {
+                serialPort.Close();
+                MessageBox.Show("Connection closed.", "Info", MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
             }
         }
     }

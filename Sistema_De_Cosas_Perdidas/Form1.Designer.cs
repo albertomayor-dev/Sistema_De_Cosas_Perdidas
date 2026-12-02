@@ -62,6 +62,10 @@
             BUSC_OBJ = new Label();
             panel1 = new Panel();
             btn_ENCONTRAR = new Button();
+            lbl_COM = new Label();
+            btn_CONNECT = new Button();
+            btn_CLOSE = new Button();
+            combox_COM = new ComboBox();
             pnl_1.SuspendLayout();
             pnl_5.SuspendLayout();
             pnl_2.SuspendLayout();
@@ -342,6 +346,7 @@
             textbox_ID.Name = "textbox_ID";
             textbox_ID.Size = new Size(223, 27);
             textbox_ID.TabIndex = 9;
+            textbox_ID.TextChanged += textbox_ID_TextChanged;
             // 
             // lbl_IDBUSCAR
             // 
@@ -405,12 +410,57 @@
             btn_ENCONTRAR.Visible = false;
             btn_ENCONTRAR.Click += btn_ENCONTRAR_Click;
             // 
+            // lbl_COM
+            // 
+            lbl_COM.AutoSize = true;
+            lbl_COM.Font = new Font("Lucida Console", 15F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lbl_COM.Location = new Point(211, 418);
+            lbl_COM.Name = "lbl_COM";
+            lbl_COM.Size = new Size(147, 25);
+            lbl_COM.TabIndex = 17;
+            lbl_COM.Text = "COM Port:";
+            // 
+            // btn_CONNECT
+            // 
+            btn_CONNECT.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btn_CONNECT.Location = new Point(211, 473);
+            btn_CONNECT.Name = "btn_CONNECT";
+            btn_CONNECT.Size = new Size(131, 29);
+            btn_CONNECT.TabIndex = 19;
+            btn_CONNECT.Text = "Connect";
+            btn_CONNECT.UseVisualStyleBackColor = true;
+            btn_CONNECT.Click += btn_CONNECT_Click;
+            // 
+            // btn_CLOSE
+            // 
+            btn_CLOSE.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btn_CLOSE.Location = new Point(428, 473);
+            btn_CLOSE.Name = "btn_CLOSE";
+            btn_CLOSE.Size = new Size(131, 29);
+            btn_CLOSE.TabIndex = 20;
+            btn_CLOSE.Text = "Close";
+            btn_CLOSE.UseVisualStyleBackColor = true;
+            btn_CLOSE.Click += btn_CLOSE_Click;
+            // 
+            // combox_COM
+            // 
+            combox_COM.FormattingEnabled = true;
+            combox_COM.Location = new Point(364, 415);
+            combox_COM.Name = "combox_COM";
+            combox_COM.Size = new Size(195, 28);
+            combox_COM.TabIndex = 21;
+            combox_COM.SelectedIndexChanged += combox_COM_SelectedIndexChanged;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Pink;
-            ClientSize = new Size(1253, 450);
+            ClientSize = new Size(1253, 543);
+            Controls.Add(combox_COM);
+            Controls.Add(btn_CLOSE);
+            Controls.Add(btn_CONNECT);
+            Controls.Add(lbl_COM);
             Controls.Add(btn_ENCONTRAR);
             Controls.Add(panel1);
             Controls.Add(btn_buscar);
@@ -486,5 +536,9 @@
         private Label BUSC_ID;
         private Panel panel1;
         private Button btn_ENCONTRAR;
+        private Label lbl_COM;
+        private Button btn_CONNECT;
+        private Button btn_CLOSE;
+        private ComboBox combox_COM;
     }
 }
