@@ -59,6 +59,7 @@
             textbox_ID = new TextBox();
             lbl_IDBUSCAR = new Label();
             btn_buscar = new Button();
+            panel1 = new Panel();
             ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).BeginInit();
             pnl_1.SuspendLayout();
             pnl_5.SuspendLayout();
@@ -365,12 +366,21 @@
             btn_buscar.Text = "Buscar";
             btn_buscar.UseVisualStyleBackColor = true;
             // 
+            // panel1
+            // 
+            panel1.ForeColor = Color.White;
+            panel1.Location = new Point(852, 233);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(250, 125);
+            panel1.TabIndex = 12;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Pink;
             ClientSize = new Size(1253, 450);
+            Controls.Add(panel1);
             Controls.Add(btn_buscar);
             Controls.Add(lbl_IDBUSCAR);
             Controls.Add(textbox_ID);
@@ -441,5 +451,6 @@
         private Label lbl_IDBUSCAR;
         private TextBox textbox_ID;
         private Button btn_buscar;
+        private Panel panel1;
     }
 }
