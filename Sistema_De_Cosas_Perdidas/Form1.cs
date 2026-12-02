@@ -14,8 +14,17 @@ namespace Sistema_De_Cosas_Perdidas
 
         private void button1_Click(object sender, EventArgs e)
         {
+            lbl_0.Text = "";
+            lbl_1.Text = "";
+            lbl_2.Text = "";
+            lbl_3.Text = "";
+            lbl_4.Text = "";
+            lbl_5.Text = "";
+            lbl_6.Text = "";
+            lbl_7.Text = "";
+
             Random random = new Random();
-            string[] objetos = { "Audifonos", "Cable", "Cartera", "INE", "Sudadera", "Computadora", "Celular", "Termo", "Tablet", "Cuaderno", "Libro", "" };
+            string[] objetos = { "Audifonos", "Cable", "Cartera", "INE", "Sudadera", "Computadora", "Celular", "Termo", "Tablet", "Cuaderno", "Libro", "ESP32", "Llaveros", "Mochilas", "Estuches", "Calculadoras" };
 
             int CANTOBJS = random.Next(1, 9);
 
@@ -84,6 +93,11 @@ namespace Sistema_De_Cosas_Perdidas
         }
 
         private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_1_Click(object sender, EventArgs e)
         {
 
         }
