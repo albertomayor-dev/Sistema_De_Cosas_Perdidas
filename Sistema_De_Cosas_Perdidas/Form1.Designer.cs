@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            fileSystemWatcher1 = new FileSystemWatcher();
             lbl_titulo = new Label();
             button1 = new Button();
             lbl_0 = new Label();
@@ -59,9 +58,10 @@
             textbox_ID = new TextBox();
             lbl_IDBUSCAR = new Label();
             btn_buscar = new Button();
+            BUSC_ID = new Label();
+            BUSC_OBJ = new Label();
             panel1 = new Panel();
-            label1 = new Label();
-            ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).BeginInit();
+            btn_ENCONTRAR = new Button();
             pnl_1.SuspendLayout();
             pnl_5.SuspendLayout();
             pnl_2.SuspendLayout();
@@ -72,11 +72,6 @@
             pnl_3.SuspendLayout();
             panel1.SuspendLayout();
             SuspendLayout();
-            // 
-            // fileSystemWatcher1
-            // 
-            fileSystemWatcher1.EnableRaisingEvents = true;
-            fileSystemWatcher1.SynchronizingObject = this;
             // 
             // lbl_titulo
             // 
@@ -127,6 +122,7 @@
             pnl_1.Name = "pnl_1";
             pnl_1.Size = new Size(112, 86);
             pnl_1.TabIndex = 2;
+            pnl_1.Paint += pnl_1_Paint;
             // 
             // lbl_4
             // 
@@ -367,26 +363,47 @@
             btn_buscar.TabIndex = 11;
             btn_buscar.Text = "Buscar";
             btn_buscar.UseVisualStyleBackColor = true;
+            btn_buscar.Click += btn_buscar_Click;
+            // 
+            // BUSC_ID
+            // 
+            BUSC_ID.AutoSize = true;
+            BUSC_ID.Font = new Font("Lucida Console", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BUSC_ID.Location = new Point(7, 39);
+            BUSC_ID.Name = "BUSC_ID";
+            BUSC_ID.Size = new Size(0, 17);
+            BUSC_ID.TabIndex = 13;
+            // 
+            // BUSC_OBJ
+            // 
+            BUSC_OBJ.AutoSize = true;
+            BUSC_OBJ.Font = new Font("Lucida Console", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BUSC_OBJ.Location = new Point(7, 71);
+            BUSC_OBJ.Name = "BUSC_OBJ";
+            BUSC_OBJ.Size = new Size(0, 17);
+            BUSC_OBJ.TabIndex = 14;
             // 
             // panel1
             // 
             panel1.BackColor = Color.White;
-            panel1.Controls.Add(label1);
-            panel1.ForeColor = Color.White;
-            panel1.Location = new Point(839, 204);
+            panel1.Controls.Add(BUSC_OBJ);
+            panel1.Controls.Add(BUSC_ID);
+            panel1.Location = new Point(875, 206);
             panel1.Name = "panel1";
-            panel1.Size = new Size(297, 75);
-            panel1.TabIndex = 12;
+            panel1.Size = new Size(250, 125);
+            panel1.TabIndex = 15;
             // 
-            // label1
+            // btn_ENCONTRAR
             // 
-            label1.AutoSize = true;
-            label1.BackColor = Color.Transparent;
-            label1.Location = new Point(0, 9);
-            label1.Name = "label1";
-            label1.Size = new Size(50, 20);
-            label1.TabIndex = 0;
-            label1.Text = "label1";
+            btn_ENCONTRAR.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btn_ENCONTRAR.Location = new Point(902, 361);
+            btn_ENCONTRAR.Name = "btn_ENCONTRAR";
+            btn_ENCONTRAR.Size = new Size(198, 29);
+            btn_ENCONTRAR.TabIndex = 16;
+            btn_ENCONTRAR.Text = "Objeto encontrado";
+            btn_ENCONTRAR.UseVisualStyleBackColor = true;
+            btn_ENCONTRAR.Visible = false;
+            btn_ENCONTRAR.Click += btn_ENCONTRAR_Click;
             // 
             // Form1
             // 
@@ -394,6 +411,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Pink;
             ClientSize = new Size(1253, 450);
+            Controls.Add(btn_ENCONTRAR);
             Controls.Add(panel1);
             Controls.Add(btn_buscar);
             Controls.Add(lbl_IDBUSCAR);
@@ -410,9 +428,7 @@
             Controls.Add(button1);
             Controls.Add(lbl_titulo);
             Name = "Form1";
-            Text = "ID:";
             Load += Form1_Load;
-            ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).EndInit();
             pnl_1.ResumeLayout(false);
             pnl_1.PerformLayout();
             pnl_5.ResumeLayout(false);
@@ -436,7 +452,6 @@
         }
 
         #endregion
-        private FileSystemWatcher fileSystemWatcher1;
         private Panel pnl_8;
         private Label ID_7;
         private Label lbl_7;
@@ -467,7 +482,9 @@
         private Label lbl_IDBUSCAR;
         private TextBox textbox_ID;
         private Button btn_buscar;
+        private Label BUSC_OBJ;
+        private Label BUSC_ID;
         private Panel panel1;
-        private Label label1;
+        private Button btn_ENCONTRAR;
     }
 }
