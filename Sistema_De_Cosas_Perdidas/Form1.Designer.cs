@@ -14,6 +14,7 @@
         protected override void Dispose(bool disposing)
         {
             // hola prueba test 12#
+            //ooola danii
             if (disposing && (components != null))
             {
                 components.Dispose();
