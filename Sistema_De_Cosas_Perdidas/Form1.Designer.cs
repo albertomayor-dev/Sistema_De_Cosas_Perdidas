@@ -60,6 +60,7 @@
             lbl_IDBUSCAR = new Label();
             btn_buscar = new Button();
             panel1 = new Panel();
+            label1 = new Label();
             ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).BeginInit();
             pnl_1.SuspendLayout();
             pnl_5.SuspendLayout();
@@ -69,6 +70,7 @@
             pnl_7.SuspendLayout();
             pnl_4.SuspendLayout();
             pnl_3.SuspendLayout();
+            panel1.SuspendLayout();
             SuspendLayout();
             // 
             // fileSystemWatcher1
@@ -359,7 +361,7 @@
             // btn_buscar
             // 
             btn_buscar.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btn_buscar.Location = new Point(937, 157);
+            btn_buscar.Location = new Point(926, 157);
             btn_buscar.Name = "btn_buscar";
             btn_buscar.Size = new Size(131, 29);
             btn_buscar.TabIndex = 11;
@@ -368,11 +370,23 @@
             // 
             // panel1
             // 
+            panel1.BackColor = Color.White;
+            panel1.Controls.Add(label1);
             panel1.ForeColor = Color.White;
-            panel1.Location = new Point(852, 233);
+            panel1.Location = new Point(839, 204);
             panel1.Name = "panel1";
-            panel1.Size = new Size(250, 125);
+            panel1.Size = new Size(297, 75);
             panel1.TabIndex = 12;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = Color.Transparent;
+            label1.Location = new Point(0, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(50, 20);
+            label1.TabIndex = 0;
+            label1.Text = "label1";
             // 
             // Form1
             // 
@@ -415,6 +429,8 @@
             pnl_4.PerformLayout();
             pnl_3.ResumeLayout(false);
             pnl_3.PerformLayout();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -452,5 +468,6 @@
         private TextBox textbox_ID;
         private Button btn_buscar;
         private Panel panel1;
+        private Label label1;
     }
 }
