@@ -128,5 +128,15 @@ namespace Sistema_De_Cosas_Perdidas
         {
 
         }
+
+        private void tabPage1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_IDBUSCAR_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
