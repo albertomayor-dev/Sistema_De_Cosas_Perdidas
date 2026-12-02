@@ -1,0 +1,91 @@
+namespace Sistema_De_Cosas_Perdidas
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            Random random = new Random();
+            string[] objetos = { "Audifonos", "Cable", "Cartera", "INE", "Sudadera", "Computadora", "Celular", "Termo", "Tablet", "Cuaderno", "Libro", "" };
+
+            int CANTOBJS = random.Next(1, 9);
+
+            for (int i = 0; i < CANTOBJS; i++)
+            {
+                switch (i)
+                {
+                    case 0:
+                        lbl_0.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 1:
+                        lbl_1.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 2:
+                        lbl_2.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 3:
+                        lbl_3.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 4:
+                        lbl_4.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 5:
+                        lbl_5.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 6:
+                        lbl_6.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+
+                    case 7:
+                        lbl_7.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        break;
+                }
+            }
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lbl_7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+    }
+}

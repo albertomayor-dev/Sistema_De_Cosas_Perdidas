@@ -1,0 +1,288 @@
+﻿namespace Sistema_De_Cosas_Perdidas
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            lbl_titulo = new Label();
+            button1 = new Button();
+            pnl_1 = new Panel();
+            lbl_0 = new Label();
+            pnl_2 = new Panel();
+            lbl_1 = new Label();
+            pnl_3 = new Panel();
+            lbl_2 = new Label();
+            pnl_4 = new Panel();
+            lbl_3 = new Label();
+            pnl_8 = new Panel();
+            lbl_7 = new Label();
+            pnl_7 = new Panel();
+            lbl_6 = new Label();
+            pnl_6 = new Panel();
+            lbl_5 = new Label();
+            pnl_5 = new Panel();
+            lbl_4 = new Label();
+            pnl_1.SuspendLayout();
+            pnl_2.SuspendLayout();
+            pnl_3.SuspendLayout();
+            pnl_4.SuspendLayout();
+            pnl_8.SuspendLayout();
+            pnl_7.SuspendLayout();
+            pnl_6.SuspendLayout();
+            pnl_5.SuspendLayout();
+            SuspendLayout();
+            // 
+            // lbl_titulo
+            // 
+            lbl_titulo.AutoSize = true;
+            lbl_titulo.Font = new Font("Lucida Console", 25.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lbl_titulo.Location = new Point(69, 32);
+            lbl_titulo.Name = "lbl_titulo";
+            lbl_titulo.Size = new Size(643, 42);
+            lbl_titulo.TabIndex = 0;
+            lbl_titulo.Text = "Sistema De Cosas Perdidas";
+            // 
+            // button1
+            // 
+            button1.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button1.Location = new Point(303, 97);
+            button1.Name = "button1";
+            button1.Size = new Size(186, 29);
+            button1.TabIndex = 1;
+            button1.Text = "Mostrar objetos";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
+            // 
+            // pnl_1
+            // 
+            pnl_1.BackColor = Color.White;
+            pnl_1.Controls.Add(lbl_0);
+            pnl_1.Location = new Point(90, 157);
+            pnl_1.Name = "pnl_1";
+            pnl_1.Size = new Size(112, 86);
+            pnl_1.TabIndex = 2;
+            // 
+            // lbl_0
+            // 
+            lbl_0.AutoSize = true;
+            lbl_0.Location = new Point(32, 36);
+            lbl_0.Name = "lbl_0";
+            lbl_0.Size = new Size(17, 20);
+            lbl_0.TabIndex = 0;
+            lbl_0.Text = "0";
+            lbl_0.Click += label1_Click;
+            // 
+            // pnl_2
+            // 
+            pnl_2.BackColor = Color.White;
+            pnl_2.Controls.Add(lbl_1);
+            pnl_2.Location = new Point(246, 157);
+            pnl_2.Name = "pnl_2";
+            pnl_2.Size = new Size(112, 86);
+            pnl_2.TabIndex = 3;
+            // 
+            // lbl_1
+            // 
+            lbl_1.AutoSize = true;
+            lbl_1.Location = new Point(29, 36);
+            lbl_1.Name = "lbl_1";
+            lbl_1.Size = new Size(17, 20);
+            lbl_1.TabIndex = 1;
+            lbl_1.Text = "1";
+            // 
+            // pnl_3
+            // 
+            pnl_3.BackColor = Color.White;
+            pnl_3.Controls.Add(lbl_2);
+            pnl_3.Location = new Point(410, 157);
+            pnl_3.Name = "pnl_3";
+            pnl_3.Size = new Size(112, 86);
+            pnl_3.TabIndex = 3;
+            // 
+            // lbl_2
+            // 
+            lbl_2.AutoSize = true;
+            lbl_2.Location = new Point(29, 36);
+            lbl_2.Name = "lbl_2";
+            lbl_2.Size = new Size(17, 20);
+            lbl_2.TabIndex = 2;
+            lbl_2.Text = "2";
+            lbl_2.Click += lbl_2_Click;
+            // 
+            // pnl_4
+            // 
+            pnl_4.BackColor = Color.White;
+            pnl_4.Controls.Add(lbl_3);
+            pnl_4.Location = new Point(571, 157);
+            pnl_4.Name = "pnl_4";
+            pnl_4.Size = new Size(112, 86);
+            pnl_4.TabIndex = 3;
+            // 
+            // lbl_3
+            // 
+            lbl_3.AutoSize = true;
+            lbl_3.Location = new Point(25, 36);
+            lbl_3.Name = "lbl_3";
+            lbl_3.Size = new Size(17, 20);
+            lbl_3.TabIndex = 3;
+            lbl_3.Text = "3";
+            lbl_3.Click += lbl_3_Click;
+            // 
+            // pnl_8
+            // 
+            pnl_8.BackColor = Color.White;
+            pnl_8.Controls.Add(lbl_7);
+            pnl_8.Location = new Point(571, 280);
+            pnl_8.Name = "pnl_8";
+            pnl_8.Size = new Size(112, 86);
+            pnl_8.TabIndex = 5;
+            // 
+            // lbl_7
+            // 
+            lbl_7.AutoSize = true;
+            lbl_7.Location = new Point(25, 38);
+            lbl_7.Name = "lbl_7";
+            lbl_7.Size = new Size(17, 20);
+            lbl_7.TabIndex = 7;
+            lbl_7.Text = "7";
+            lbl_7.Click += lbl_7_Click;
+            // 
+            // pnl_7
+            // 
+            pnl_7.BackColor = Color.White;
+            pnl_7.Controls.Add(lbl_6);
+            pnl_7.Location = new Point(410, 280);
+            pnl_7.Name = "pnl_7";
+            pnl_7.Size = new Size(112, 86);
+            pnl_7.TabIndex = 6;
+            // 
+            // lbl_6
+            // 
+            lbl_6.AutoSize = true;
+            lbl_6.Location = new Point(29, 38);
+            lbl_6.Name = "lbl_6";
+            lbl_6.Size = new Size(17, 20);
+            lbl_6.TabIndex = 6;
+            lbl_6.Text = "6";
+            // 
+            // pnl_6
+            // 
+            pnl_6.BackColor = Color.White;
+            pnl_6.Controls.Add(lbl_5);
+            pnl_6.Location = new Point(246, 280);
+            pnl_6.Name = "pnl_6";
+            pnl_6.Size = new Size(112, 86);
+            pnl_6.TabIndex = 7;
+            // 
+            // lbl_5
+            // 
+            lbl_5.AutoSize = true;
+            lbl_5.Location = new Point(29, 38);
+            lbl_5.Name = "lbl_5";
+            lbl_5.Size = new Size(17, 20);
+            lbl_5.TabIndex = 5;
+            lbl_5.Text = "5";
+            lbl_5.Click += label6_Click;
+            // 
+            // pnl_5
+            // 
+            pnl_5.BackColor = Color.White;
+            pnl_5.Controls.Add(lbl_4);
+            pnl_5.Location = new Point(90, 280);
+            pnl_5.Name = "pnl_5";
+            pnl_5.Size = new Size(112, 86);
+            pnl_5.TabIndex = 4;
+            // 
+            // lbl_4
+            // 
+            lbl_4.AutoSize = true;
+            lbl_4.Location = new Point(32, 38);
+            lbl_4.Name = "lbl_4";
+            lbl_4.Size = new Size(17, 20);
+            lbl_4.TabIndex = 4;
+            lbl_4.Text = "4";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(802, 450);
+            Controls.Add(pnl_8);
+            Controls.Add(pnl_4);
+            Controls.Add(pnl_7);
+            Controls.Add(pnl_3);
+            Controls.Add(pnl_6);
+            Controls.Add(pnl_2);
+            Controls.Add(pnl_5);
+            Controls.Add(pnl_1);
+            Controls.Add(button1);
+            Controls.Add(lbl_titulo);
+            Name = "Form1";
+            Text = "Form1";
+            Load += Form1_Load;
+            pnl_1.ResumeLayout(false);
+            pnl_1.PerformLayout();
+            pnl_2.ResumeLayout(false);
+            pnl_2.PerformLayout();
+            pnl_3.ResumeLayout(false);
+            pnl_3.PerformLayout();
+            pnl_4.ResumeLayout(false);
+            pnl_4.PerformLayout();
+            pnl_8.ResumeLayout(false);
+            pnl_8.PerformLayout();
+            pnl_7.ResumeLayout(false);
+            pnl_7.PerformLayout();
+            pnl_6.ResumeLayout(false);
+            pnl_6.PerformLayout();
+            pnl_5.ResumeLayout(false);
+            pnl_5.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label lbl_titulo;
+        private Button button1;
+        private Panel pnl_1;
+        private Panel pnl_2;
+        private Panel pnl_3;
+        private Panel pnl_4;
+        private Panel pnl_8;
+        private Panel pnl_7;
+        private Panel pnl_6;
+        private Panel pnl_5;
+        private Label lbl_0;
+        private Label lbl_1;
+        private Label lbl_2;
+        private Label lbl_3;
+        private Label lbl_7;
+        private Label lbl_6;
+        private Label lbl_5;
+        private Label lbl_4;
+    }
+}
