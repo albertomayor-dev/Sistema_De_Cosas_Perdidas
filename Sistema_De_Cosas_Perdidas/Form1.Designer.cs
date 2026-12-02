@@ -46,6 +46,8 @@
             pnl_3 = new Panel();
             pnl_2 = new Panel();
             pnl_1 = new Panel();
+            ID_0 = new Label();
+            ID_1 = new Label();
             pnl_8.SuspendLayout();
             pnl_7.SuspendLayout();
             pnl_6.SuspendLayout();
@@ -211,6 +213,7 @@
             // pnl_2
             // 
             pnl_2.BackColor = Color.White;
+            pnl_2.Controls.Add(ID_1);
             pnl_2.Controls.Add(lbl_1);
             pnl_2.Location = new Point(246, 157);
             pnl_2.Name = "pnl_2";
@@ -220,11 +223,32 @@
             // pnl_1
             // 
             pnl_1.BackColor = Color.White;
+            pnl_1.Controls.Add(ID_0);
             pnl_1.Controls.Add(lbl_0);
             pnl_1.Location = new Point(90, 157);
             pnl_1.Name = "pnl_1";
             pnl_1.Size = new Size(112, 86);
             pnl_1.TabIndex = 2;
+            // 
+            // ID_0
+            // 
+            ID_0.AutoSize = true;
+            ID_0.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_0.Location = new Point(0, 30);
+            ID_0.Name = "ID_0";
+            ID_0.Size = new Size(61, 15);
+            ID_0.TabIndex = 1;
+            ID_0.Text = "label1";
+            // 
+            // ID_1
+            // 
+            ID_1.AutoSize = true;
+            ID_1.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_1.Location = new Point(0, 30);
+            ID_1.Name = "ID_1";
+            ID_1.Size = new Size(61, 15);
+            ID_1.TabIndex = 2;
+            ID_1.Text = "label1";
             // 
             // Form1
             // 
@@ -285,5 +309,7 @@
         private Panel pnl_3;
         private Panel pnl_2;
         private Panel pnl_1;
+        private Label ID_0;
+        private Label ID_1;
     }
 }
