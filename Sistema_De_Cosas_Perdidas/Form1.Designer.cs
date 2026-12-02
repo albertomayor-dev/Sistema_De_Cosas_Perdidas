@@ -34,20 +34,27 @@
             lbl_2 = new Label();
             lbl_3 = new Label();
             pnl_8 = new Panel();
+            ID_7 = new Label();
             lbl_7 = new Label();
             pnl_7 = new Panel();
+            ID_6 = new Label();
             lbl_6 = new Label();
             lbl_5 = new Label();
             lbl_4 = new Label();
             lbl_0 = new Label();
             pnl_6 = new Panel();
+            ID_5 = new Label();
             pnl_5 = new Panel();
+            ID_4 = new Label();
             pnl_4 = new Panel();
+            ID_3 = new Label();
             pnl_3 = new Panel();
+            ID_2 = new Label();
             pnl_2 = new Panel();
+            ID_1 = new Label();
             pnl_1 = new Panel();
             ID_0 = new Label();
-            ID_1 = new Label();
+            fileSystemWatcher1 = new FileSystemWatcher();
             pnl_8.SuspendLayout();
             pnl_7.SuspendLayout();
             pnl_6.SuspendLayout();
@@ -56,6 +63,7 @@
             pnl_3.SuspendLayout();
             pnl_2.SuspendLayout();
             pnl_1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).BeginInit();
             SuspendLayout();
             // 
             // lbl_titulo
@@ -111,11 +119,21 @@
             // pnl_8
             // 
             pnl_8.BackColor = Color.White;
+            pnl_8.Controls.Add(ID_7);
             pnl_8.Controls.Add(lbl_7);
             pnl_8.Location = new Point(571, 280);
             pnl_8.Name = "pnl_8";
             pnl_8.Size = new Size(112, 86);
             pnl_8.TabIndex = 5;
+            // 
+            // ID_7
+            // 
+            ID_7.AutoSize = true;
+            ID_7.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_7.Location = new Point(0, 29);
+            ID_7.Name = "ID_7";
+            ID_7.Size = new Size(0, 15);
+            ID_7.TabIndex = 8;
             // 
             // lbl_7
             // 
@@ -130,11 +148,21 @@
             // pnl_7
             // 
             pnl_7.BackColor = Color.White;
+            pnl_7.Controls.Add(ID_6);
             pnl_7.Controls.Add(lbl_6);
             pnl_7.Location = new Point(410, 280);
             pnl_7.Name = "pnl_7";
             pnl_7.Size = new Size(112, 86);
             pnl_7.TabIndex = 6;
+            // 
+            // ID_6
+            // 
+            ID_6.AutoSize = true;
+            ID_6.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_6.Location = new Point(0, 29);
+            ID_6.Name = "ID_6";
+            ID_6.Size = new Size(0, 15);
+            ID_6.TabIndex = 7;
             // 
             // lbl_6
             // 
@@ -177,38 +205,80 @@
             // pnl_6
             // 
             pnl_6.BackColor = Color.White;
+            pnl_6.Controls.Add(ID_5);
             pnl_6.Controls.Add(lbl_5);
             pnl_6.Location = new Point(246, 280);
             pnl_6.Name = "pnl_6";
             pnl_6.Size = new Size(112, 86);
             pnl_6.TabIndex = 7;
             // 
+            // ID_5
+            // 
+            ID_5.AutoSize = true;
+            ID_5.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_5.Location = new Point(0, 29);
+            ID_5.Name = "ID_5";
+            ID_5.Size = new Size(0, 15);
+            ID_5.TabIndex = 6;
+            ID_5.Click += ID_5_Click;
+            // 
             // pnl_5
             // 
             pnl_5.BackColor = Color.White;
+            pnl_5.Controls.Add(ID_4);
             pnl_5.Controls.Add(lbl_4);
             pnl_5.Location = new Point(90, 280);
             pnl_5.Name = "pnl_5";
             pnl_5.Size = new Size(112, 86);
             pnl_5.TabIndex = 4;
             // 
+            // ID_4
+            // 
+            ID_4.AutoSize = true;
+            ID_4.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_4.Location = new Point(0, 29);
+            ID_4.Name = "ID_4";
+            ID_4.Size = new Size(0, 15);
+            ID_4.TabIndex = 5;
+            // 
             // pnl_4
             // 
             pnl_4.BackColor = Color.White;
+            pnl_4.Controls.Add(ID_3);
             pnl_4.Controls.Add(lbl_3);
             pnl_4.Location = new Point(571, 157);
             pnl_4.Name = "pnl_4";
             pnl_4.Size = new Size(112, 86);
             pnl_4.TabIndex = 3;
             // 
+            // ID_3
+            // 
+            ID_3.AutoSize = true;
+            ID_3.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_3.Location = new Point(0, 30);
+            ID_3.Name = "ID_3";
+            ID_3.Size = new Size(0, 15);
+            ID_3.TabIndex = 4;
+            ID_3.Click += ID_3_Click;
+            // 
             // pnl_3
             // 
             pnl_3.BackColor = Color.White;
+            pnl_3.Controls.Add(ID_2);
             pnl_3.Controls.Add(lbl_2);
             pnl_3.Location = new Point(410, 157);
             pnl_3.Name = "pnl_3";
             pnl_3.Size = new Size(112, 86);
             pnl_3.TabIndex = 3;
+            // 
+            // ID_2
+            // 
+            ID_2.AutoSize = true;
+            ID_2.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_2.Location = new Point(0, 30);
+            ID_2.Name = "ID_2";
+            ID_2.Size = new Size(0, 15);
+            ID_2.TabIndex = 3;
             // 
             // pnl_2
             // 
@@ -219,6 +289,15 @@
             pnl_2.Name = "pnl_2";
             pnl_2.Size = new Size(112, 86);
             pnl_2.TabIndex = 3;
+            // 
+            // ID_1
+            // 
+            ID_1.AutoSize = true;
+            ID_1.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            ID_1.Location = new Point(0, 30);
+            ID_1.Name = "ID_1";
+            ID_1.Size = new Size(0, 15);
+            ID_1.TabIndex = 2;
             // 
             // pnl_1
             // 
@@ -236,19 +315,13 @@
             ID_0.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             ID_0.Location = new Point(0, 30);
             ID_0.Name = "ID_0";
-            ID_0.Size = new Size(61, 15);
+            ID_0.Size = new Size(0, 15);
             ID_0.TabIndex = 1;
-            ID_0.Text = "label1";
             // 
-            // ID_1
+            // fileSystemWatcher1
             // 
-            ID_1.AutoSize = true;
-            ID_1.Font = new Font("Lucida Console", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            ID_1.Location = new Point(0, 30);
-            ID_1.Name = "ID_1";
-            ID_1.Size = new Size(61, 15);
-            ID_1.TabIndex = 2;
-            ID_1.Text = "label1";
+            fileSystemWatcher1.EnableRaisingEvents = true;
+            fileSystemWatcher1.SynchronizingObject = this;
             // 
             // Form1
             // 
@@ -285,6 +358,7 @@
             pnl_2.PerformLayout();
             pnl_1.ResumeLayout(false);
             pnl_1.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)fileSystemWatcher1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -311,5 +385,12 @@
         private Panel pnl_1;
         private Label ID_0;
         private Label ID_1;
+        private Label ID_2;
+        private Label ID_7;
+        private Label ID_6;
+        private Label ID_5;
+        private Label ID_4;
+        private Label ID_3;
+        private FileSystemWatcher fileSystemWatcher1;
     }
 }

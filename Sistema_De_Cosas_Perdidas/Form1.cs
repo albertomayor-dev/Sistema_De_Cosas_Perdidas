@@ -23,8 +23,17 @@ namespace Sistema_De_Cosas_Perdidas
             lbl_6.Text = "";
             lbl_7.Text = "";
 
+            ID_0.Text = "";
+            ID_1.Text = "";
+            ID_2.Text = "";
+            ID_3.Text = "";
+            ID_4.Text = "";
+            ID_5.Text = "";
+            ID_6.Text = "";
+            ID_7.Text = "";
+
             Random random = new Random();
-            string[] objetos = { "Audifonos", "Cable", "Cartera", "INE", "Sudadera", "Computadora", "Celular", "Termo", "Tablet", "Cuaderno", "Libro", "ESP32", "Llaveros", "Mochilas", "Estuches", "Calculadoras" };
+            string[] objetos = { "Audifonos", "Cable", "Cartera", "INE", "Sudadera", "Computadora", "Celular", "Termo", "Tablet", "Cuaderno", "Libro", "ESP32", "Llaveros", "Mochilas", "Estuches", "Calculadoras", "Lapiz", "Pluma", "Blush" };
 
             int CANTOBJS = random.Next(1, 9);
 
@@ -34,34 +43,42 @@ namespace Sistema_De_Cosas_Perdidas
                 {
                     case 0:
                         lbl_0.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_0.Text = "ID: 0".ToString();
                         break;
 
                     case 1:
                         lbl_1.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_1.Text = "ID: 1".ToString();
                         break;
 
                     case 2:
                         lbl_2.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_2.Text = "ID: 2".ToString();
                         break;
 
                     case 3:
                         lbl_3.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_3.Text = "ID: 3".ToString();
                         break;
 
                     case 4:
                         lbl_4.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_4.Text = "ID: 4".ToString();
                         break;
 
                     case 5:
                         lbl_5.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_5.Text = "ID: 5".ToString();
                         break;
 
                     case 6:
                         lbl_6.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_6.Text = "ID: 6".ToString();
                         break;
 
                     case 7:
                         lbl_7.Text = objetos[random.Next(0, objetos.Length)].ToString();
+                        ID_7.Text = "ID: 7".ToString();
                         break;
                 }
             }
@@ -98,6 +115,16 @@ namespace Sistema_De_Cosas_Perdidas
         }
 
         private void lbl_1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ID_3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ID_5_Click(object sender, EventArgs e)
         {
 
         }
